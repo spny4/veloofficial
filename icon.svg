@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12284B"/>
+      <stop offset="1" stop-color="#0B1428"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <text x="50%" y="40%" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif"
+    font-size="150" font-weight="900" fill="#EDE6D6" letter-spacing="-6">LE</text>
+  <text x="50%" y="70%" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif"
+    font-size="150" font-weight="900" fill="#F2C230" letter-spacing="-6">CIR</text>
+</svg>
